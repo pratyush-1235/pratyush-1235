@@ -122,8 +122,6 @@ A Streamlit app that generates day-trip itineraries from a city and the travelle
 **Built with:** Python, Streamlit, LangChain and Groq.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [MED-TRACK-PRO](https://github.com/pratyush-1235/MED-TRACK-PRO)
