@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Pratyush Paradarshi Patra - Java Full-Stack Developer</title>
+  <desc id="desc">A dark cinematic banner for a Java and Spring Boot full-stack engineer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08090B"/>
+      <stop offset="1" stop-color="#101216"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1030 90) rotate(135) scale(390)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A3FF6F" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#A3FF6F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" stroke="#24272D"/>
+  <rect width="1200" height="360" rx="24" fill="url(#glow)"/>
+  <path d="M0 274H1200" stroke="#1C1F24"/>
+  <text x="66" y="78" fill="#969BA5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="3">SOFTWARE ENGINEER / 2026</text>
+  <text x="64" y="140" fill="#F4F4F5" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="760">PRATYUSH PARADARSHI</text>
+  <text x="64" y="184" fill="#F4F4F5" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="760">PATRA</text>
+  <text x="66" y="232" fill="#A3FF6F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">SYSTEM ENGINEER @ INFOSYS</text>
+  <text x="66" y="260" fill="#969BA5" font-family="Inter, Arial, sans-serif" font-size="16">Java Full-Stack Development  ·  Spring Boot  ·  Angular  ·  REST APIs</text>
+  <g transform="translate(824 72)">
+    <rect width="310" height="216" rx="14" fill="#08090B" stroke="#282C33"/>
+    <circle cx="18" cy="18" r="4" fill="#A3FF6F"/>
+    <circle cx="34" cy="18" r="4" fill="#969BA5" fill-opacity=".35"/>
+    <circle cx="50" cy="18" r="4" fill="#969BA5" fill-opacity=".35"/>
+    <path d="M0 38H310" stroke="#282C33"/>
+    <text x="24" y="76" fill="#969BA5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">$ whoami</text>
+    <text x="24" y="104" fill="#F4F4F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">pratyush-patra</text>
+    <text x="24" y="140" fill="#969BA5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">$ role</text>
+    <text x="24" y="168" fill="#A3FF6F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">Java Full-Stack Developer</text>
+  </g>
+</svg>
