@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/pratyush-paradarshi-patra-077134267"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://pratyush-1235.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://personal-portfolio-modified.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:pratyushpatra638@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/pratyush-1235"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 
@@ -143,8 +143,7 @@ I enjoy strengthening fundamentals through consistent practice.
 - 4-star HackerRank rating in C++.
 - Regular practice of data structures, algorithms and object-oriented programming.
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/)
+
 
 ## Learning & collaboration
 
