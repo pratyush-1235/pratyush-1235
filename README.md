@@ -6,7 +6,6 @@
 
 <a href="https://www.linkedin.com/in/pratyush-paradarshi-patra-077134267"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://personal-portfolio-modified.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:pratyushpatra638@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/pratyush-1235"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
@@ -87,9 +86,9 @@ An AI-powered outreach application for creating personalised cold emails, subjec
 
 ### [AI Code Reviewer](https://github.com/pratyush-1235/AI-CODE-REVIEWER)
 
-An AI-assisted code review project designed to analyse code and surface potential logic, security and performance concerns across multiple programming languages.
+A Streamlit application that accepts Python snippets and uses Google's Gemini API to provide feedback on correctness, security, performance and maintainability.
 
-**Built with:** Python, LLM APIs and application integration.
+**Built with:** Python, Streamlit and Google Gemini.
 
 </td>
 </tr>
@@ -105,11 +104,22 @@ A project-driven learning repository covering agent foundations, tool use, memor
 </td>
 <td width="50%" valign="top">
 
-### [AI-Powered Travel Planner](https://github.com/pratyush-1235/AI-POWERED-TRAVEL-PLANNER)
+### [AI Data Science Tutor](https://github.com/pratyush-1235/AI-Data-Science-Tutor)
 
-An AI travel-planning application that generates trip itineraries from destination, duration and budget inputs.
+A conversational tutor for data science topics, with industry-oriented guidance, chat history and resume feedback features.
 
-**Built with:** Python, Flask, OpenAI API, HTML, CSS and Bootstrap.
+**Built with:** Python, Streamlit, Gemini, Pandas and Plotly.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AI Travel Itinerary Planner](https://github.com/pratyush-1235/AI-TRAVEL-PLANNER)
+
+A Streamlit app that generates day-trip itineraries from a city and the traveller's interests.
+
+**Built with:** Python, Streamlit, LangChain and Groq.
 
 </td>
 </tr>
@@ -157,7 +167,6 @@ If you're building something in these areas, feel free to connect.
 
 <a href="https://www.linkedin.com/in/pratyush-paradarshi-patra-077134267">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://github.com/pratyush-1235">GitHub</a> &nbsp;·&nbsp;
-<a href="mailto:pratyushpatra638@gmail.com">Email</a> &nbsp;·&nbsp;
 <a href="https://personal-portfolio-modified.vercel.app/">Portfolio</a>
 
 <br/><br/>
