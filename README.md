@@ -165,7 +165,7 @@ If you're building something in these areas, feel free to connect.
 
 <a href="https://www.linkedin.com/in/pratyush-paradarshi-patra-077134267">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://github.com/pratyush-1235">GitHub</a> &nbsp;·&nbsp;
-<a href="https://personal-portfolio-modified.vercel.app/">Portfolio</a>
+<a href="https://career-rally.vercel.app/">Portfolio</a>
 
 <br/><br/>
 
